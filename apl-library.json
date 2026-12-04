@@ -1,0 +1,20 @@
+{
+  "name": "podman",
+  "package": "podman",
+  "version": "1.0.0",
+  "title": "مكتبة podman — مكتبة podman للغة APL للغة APL",
+  "description": "مكتبة podman للغة APL. كلمات عربية للغة APL تلف حزمة podman.",
+  "entry": "podman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "podman"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "podman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-podman"
+}
