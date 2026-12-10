@@ -3,7 +3,7 @@
  "package": "podman",
  "version": "1.0.0",
  "title": "مكتبة podman للغة APL",
- "description": "مكتبة podman للغة APL. كلمات عربية للغة APL تلف حزمة podman.",
+ "description": "إدارة حاويات Podman بأسماء عربية: العملاء والإصدارات والمخرجات.",
  "entry": "podman_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
